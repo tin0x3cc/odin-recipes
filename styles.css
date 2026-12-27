@@ -1,0 +1,52 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: bisque;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+h1,
+h2 {
+    background-color: cornflowerblue;
+    color: bisque;
+    padding: 8px;
+    border-radius: 25px;
+}
+
+.main-title {
+    text-align: center;
+}
+
+.recipes-list {
+    text-align: center;
+    margin-top: 32px;
+}
+
+.recipes-list li {
+    display: inline-block;
+    margin: 0 16px;
+}
+
+.recipes-list a {
+    text-decoration: none;
+    color: bisque;
+    background-color: cornflowerblue;
+    padding: 8px;
+}
+
+a {
+    color: cornflowerblue;
+}
+
+a:hover {
+    font-style: italic;
+    font-weight: bold;
+}
+
+img {
+    height: 435px;
+    width: auto;
+    border-radius: 25px;
+}
